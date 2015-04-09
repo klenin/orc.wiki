@@ -1,4 +1,4 @@
-Welcome to the ORC wiki!
+Доюро пожаловать в ORC wiki!
 
 # Разделы wiki
 
