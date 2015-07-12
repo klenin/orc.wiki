@@ -7,4 +7,4 @@
 - [Обзор существующих методов решения](https://github.com/GuraYaroslava/orc/wiki/Обзор-существующих-методов-решения)
 - [Направления дальнейшей деятельности](https://github.com/GuraYaroslava/orc/wiki/Направления-дальнейшей-деятельности)
 - [Развертывание приложения на Heroku](https://github.com/GuraYaroslava/orc/wiki/Развертывание-приложения-на-Heroku)
-- [Экспорт и импорт данных базы Heroku](https://github.com/GuraYaroslava/orc/wiki/Экспорт-и-импорт-данных-базы-Heroku)
+- [Базы Heroku: импорт и экспорт](https://github.com/GuraYaroslava/orc/wiki/Базы-Heroku:-импорт-и-экспорт)
