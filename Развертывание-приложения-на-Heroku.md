@@ -80,7 +80,7 @@
 
 Если при открытии сайта возникает ошибка, посмотреть логи на сервере:
 
-    heroku logs –tail
+    heroku logs –tail -a <имя приложения>
  
 [1]: https://dashboard.heroku.com
 [2]: https://id.heroku.com/signup
