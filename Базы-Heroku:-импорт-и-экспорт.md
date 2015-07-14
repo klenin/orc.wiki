@@ -23,6 +23,9 @@ Cделать дамп удаленной базы:
 Экспортировать `anyname.dump` в базу данных [Heroku][1]:
 
     heroku pg:backups restore '<ссылка на файл>' DATABASE_URL -a <название heroku-приложения>
+
+В процессе выполения команды будет предложено еще раз ввести <название heroku-приложения>.
+
 [1]: https://dashboard.heroku.com
 [2]: http://www.postgresql.org/
 [3]: https://www.dropbox.com/help
